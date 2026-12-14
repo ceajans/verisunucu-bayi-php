@@ -1,0 +1,40 @@
+{
+    "name": "ceajans/verisunucu-bayi-php",
+    "description": "Verisunucu.net Bayi API istemcisi: sipariş, hizmet yönetimi, DiyoVM durumu, webhook doğrulama (beta)",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "verisunucu",
+        "reseller",
+        "bayi",
+        "whmcs",
+        "diyovm",
+        "game-server",
+        "vds",
+        "hosting",
+        "api-client"
+    ],
+    "homepage": "https://github.com/ceajans/verisunucu-bayi-php",
+    "authors": [
+        {
+            "name": "Çetin Kurt (CEAjans)",
+            "homepage": "https://cea.net.tr",
+            "role": "Geliştirici"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/ceajans/verisunucu-bayi-php/issues",
+        "source": "https://github.com/ceajans/verisunucu-bayi-php",
+        "docs": "https://github.com/ceajans/verisunucu-bayi-entegrasyon/blob/main/docs/API.md"
+    },
+    "require": {
+        "php": ">=7.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Verisunucu\\Bayi\\": "src/"
+        }
+    }
+}
