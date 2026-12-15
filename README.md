@@ -1,7 +1,7 @@
 # Verisunucu Bayi — PHP SDK
 
 [![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-1d4ed8)](LICENSE)
-![Sürüm 0.9.1](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.9.1-334155)
+![Sürüm 0.9.2](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.9.2-334155)
 ![Durum: Beta](https://img.shields.io/badge/durum-beta-f59e0b)
 ![PHP 7.2+](https://img.shields.io/badge/PHP-7.2%2B-334155)
 ![Bağımlılık: yok](https://img.shields.io/badge/ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k-yok-0f7a4f)
@@ -132,10 +132,10 @@ Kit beş ayrı depodan oluşur; ihtiyacınız olanı kurun:
 | Depo | Ne için | Sürüm |
 |---|---|---|
 | [verisunucu-bayi-entegrasyon](https://github.com/ceajans/verisunucu-bayi-entegrasyon) | Başlangıç noktası: API belgeleri, webhook, uptime izleme | — |
-| [verisunucu-bayi-whmcs](https://github.com/ceajans/verisunucu-bayi-whmcs) | WHMCS sunucu modülü | 1.3 |
-| [verisunucu-bayi-wisecp](https://github.com/ceajans/verisunucu-bayi-wisecp) | WiseCP 3.x / 5.0 sunucu modülü | 0.9.0 |
-| [verisunucu-bayi-php](https://github.com/ceajans/verisunucu-bayi-php) | Bağımlılıksız PHP SDK | 0.9.1 |
-| [verisunucu-bayi-laravel](https://github.com/ceajans/verisunucu-bayi-laravel) | Laravel 8–12 paketi | 0.9.1 |
+| [verisunucu-bayi-whmcs](https://github.com/ceajans/verisunucu-bayi-whmcs) | WHMCS sunucu modülü | 1.4.0 |
+| [verisunucu-bayi-wisecp](https://github.com/ceajans/verisunucu-bayi-wisecp) | WiseCP 3.x / 5.0 sunucu modülü | 0.9.1 |
+| [verisunucu-bayi-php](https://github.com/ceajans/verisunucu-bayi-php) | Bağımlılıksız PHP SDK | 0.9.2 |
+| [verisunucu-bayi-laravel](https://github.com/ceajans/verisunucu-bayi-laravel) | Laravel 8–12 paketi | 0.9.2 |
 
 ## Verisunucu.net hakkında
 

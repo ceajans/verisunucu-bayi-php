@@ -24,7 +24,7 @@ namespace Verisunucu\Bayi;
  */
 final class Istemci
 {
-    const SURUM = '0.9.1-beta';
+    const SURUM = '0.9.2-beta';
     const VARSAYILAN_ADRES = 'https://musteri.verisunucu.net/modules/addons/vs_bayilik/api.php';
     const DONGULER = ['monthly', 'quarterly', 'semiannually', 'annually', 'biennially', 'triennially', 'onetime'];
 
@@ -103,7 +103,9 @@ final class Istemci
     }
 
     /**
-     * Bakiyeden ödenen sipariş. $ek: alan_adi, hostname, secenekler ([seçenek id => değer]), istek_no.
+     * Bakiyeden ödenen sipariş. $ek: alan_adi, hostname, secenekler ([seçenek id => değer]), istek_no, musteri_ad, musteri_iletisim, sifre_goster.
+     * musteri_ad ya da musteri_iletisim verirseniz hizmete girişsiz bir müşteri sayfası açılır; yanıtta "musteri_sayfasi" bağlantısı döner.
+     * Yanıttaki "kurulum_durumu": onay_bekliyor, kuruluyor, kuruldu, gecikti, elle_kurulum (sonra hizmet() ile izleyin).
      * istek_no vermezseniz bir tane üretilir; kendi sisteminizdeki sipariş/hizmet numaranızı vermeniz önerilir
      * (ör. "site-siparis-1842"): aynı numarayla gelen ikinci istek yeni sipariş açmaz, ilkinin bilgisini döner ("tekrar": true).
      *
@@ -116,10 +118,13 @@ final class Istemci
             throw new \InvalidArgumentException('Geçersiz ödeme dönemi: ' . implode(', ', self::DONGULER));
         }
         $veri = ['pid' => (int) $pid, 'dongu' => $dongu];
-        foreach (['alan_adi', 'hostname'] as $a) {
+        foreach (['alan_adi', 'hostname', 'musteri_ad', 'musteri_iletisim'] as $a) {
             if (isset($ek[$a]) && (string) $ek[$a] !== '') {
                 $veri[$a] = (string) $ek[$a];
             }
+        }
+        if (isset($ek['sifre_goster'])) {
+            $veri['sifre_goster'] = $ek['sifre_goster'] ? '1' : '0';
         }
         if (!empty($ek['secenekler'])) {
             $veri['secenekler'] = json_encode((array) $ek['secenekler']);
